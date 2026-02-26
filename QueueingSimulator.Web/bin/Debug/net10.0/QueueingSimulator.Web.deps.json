@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "QueueingSimulator.Web/1.0.0": {
+        "dependencies": {
+          "QueueingSimulator.Core": "1.0.0"
+        },
+        "runtime": {
+          "QueueingSimulator.Web.dll": {}
+        }
+      },
+      "QueueingSimulator.Core/1.0.0": {
+        "runtime": {
+          "QueueingSimulator.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QueueingSimulator.Web/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "QueueingSimulator.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

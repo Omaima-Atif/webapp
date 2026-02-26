@@ -1,0 +1,11 @@
+C:\QueueModellingSimulator\QueueingSimulator.Core\bin\Debug\net10.0\QueueingSimulator.Core.deps.json
+C:\QueueModellingSimulator\QueueingSimulator.Core\bin\Debug\net10.0\QueueingSimulator.Core.dll
+C:\QueueModellingSimulator\QueueingSimulator.Core\bin\Debug\net10.0\QueueingSimulator.Core.pdb
+C:\QueueModellingSimulator\QueueingSimulator.Core\obj\Debug\net10.0\QueueingSimulator.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\QueueModellingSimulator\QueueingSimulator.Core\obj\Debug\net10.0\QueueingSimulator.Core.AssemblyInfoInputs.cache
+C:\QueueModellingSimulator\QueueingSimulator.Core\obj\Debug\net10.0\QueueingSimulator.Core.AssemblyInfo.cs
+C:\QueueModellingSimulator\QueueingSimulator.Core\obj\Debug\net10.0\QueueingSimulator.Core.csproj.CoreCompileInputs.cache
+C:\QueueModellingSimulator\QueueingSimulator.Core\obj\Debug\net10.0\QueueingSimulator.Core.dll
+C:\QueueModellingSimulator\QueueingSimulator.Core\obj\Debug\net10.0\refint\QueueingSimulator.Core.dll
+C:\QueueModellingSimulator\QueueingSimulator.Core\obj\Debug\net10.0\QueueingSimulator.Core.pdb
+C:\QueueModellingSimulator\QueueingSimulator.Core\obj\Debug\net10.0\ref\QueueingSimulator.Core.dll

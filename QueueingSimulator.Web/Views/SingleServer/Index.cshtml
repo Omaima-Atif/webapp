@@ -1,0 +1,55 @@
+@model QueueingSimulator.Web.ViewModels.QueueFormViewModel
+
+<h2>Single Server Queue Models</h2>
+
+<form method="post">
+
+    <label>Model Type</label>
+    <select asp-for="Input.ModelType">
+        <option value="MM1">M/M/1</option>
+        <option value="MG1">M/G/1</option>
+        <option value="GG1">G/G/1</option>
+    </select>
+
+    <br />
+
+    <label>Arrival Rate (λ)</label>
+    <input asp-for="Input.ArrivalRate" type="number" step="0.01" required />
+
+    <br />
+
+    <label>Service Rate (μ)</label>
+    <input asp-for="Input.ServiceRate" type="number" step="0.01" required />
+
+    <br />
+
+    <label>Arrival Variance (G/G/1 only)</label>
+    <input asp-for="Input.ArrivalVariance" type="number" step="0.01" />
+
+    <br />
+
+    <label>Service Variance (M/G/1 & G/G/1)</label>
+    <input asp-for="Input.ServiceVariance" type="number" step="0.01" />
+
+    <br /><br />
+
+    <button type="submit">Calculate</button>
+</form>
+
+@if (Model.Result != null)
+{
+    if (!Model.Result.IsStable)
+    {
+        <p style="color:red;">System is unstable (λ ≥ μ)</p>
+    }
+    else
+    {
+        <h3>Results</h3>
+        <p>Utilization (ρ): @Model.Result.Utilization</p>
+        <p>L: @Model.Result.L</p>
+        <p>Lq: @Model.Result.Lq</p>
+        <p>W: @Model.Result.W</p>
+        <p>Wq: @Model.Result.Wq</p>
+        <p><strong>@Model.Result.FormulaUsed</strong></p>
+    }
+}
